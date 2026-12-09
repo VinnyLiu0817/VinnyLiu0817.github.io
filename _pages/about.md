@@ -27,7 +27,9 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 # 🔥 News
 <div class="news-box" markdown="1">
 
-* **[Aug 2026]** 🎉 Our work about multi-agent LLM application for paper-code discrepancy detection is accepted to **EMNLP 2026 (Main)**! See you in Budapest🇭🇺!
+* **[Dec 2026]** 🎉 Our work about a novel generalizability evaluation method for vertical federated learning is accepted to **INFOCOM 2027**! See you in Hawaii 🏝️!
+
+* **[Aug 2026]** 🎉 Our work about multi-agent LLM application for paper-code discrepancy detection is accepted to **EMNLP 2026 (Main)**! See you in Budapest🇭🇺! [(Link)](https://arxiv.org/abs/2609.03416)
 
 * **[Aug 2026]** 🎉 One paper about personalization inertia in LLM agents is accepted to **EMNLP 2026 (Findings)**! Congrats Wenhao!
 
@@ -48,6 +50,18 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 # 📝 Selected Publications
 
 - [Full publication list](https://scholar.google.com/citations?user=jBqijFIAAAAJ&hl)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">INFOCOM 2027</div><img src='images/ADE-image2.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning
+
+**Weijie Liu**, Xinchen Zhang, Zhihan Jiang, Jinze Li, Xiaoxi Zhang, Edith Cheuk-Han Ngai
+
+<strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A novel approach to evaluating model generalizability in vertical federated learning without the need for held-out validation data.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 (Main)</div><img src='images/dude.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -106,11 +120,11 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 
 # 🔖 Academic Services
 I served as a reviewer / PC member for the following conferences and journals:
-  - **Conferences:** KDD 2026, ICML 2026, NeurIPS 2026, AAAI 2027, MMM 2027
+  - **Conferences:** KDD 2026, ICML (2026, 2027), NeurIPS 2026, AAAI 2027, MMM 2027
   - **Journals:**  IEEE TMC, IEEE TSC, IEEE TNSE, IEEE Network Magazine
 
 # 📖 Educations
-- *2024.09 - 2028.08 (expected)*, Ph.D, The University of Hong Kong, Department of Electrical and Computer Engineering
+- *2024.09 - Present*, Ph.D, The University of Hong Kong, Department of Electrical and Computer Engineering
 - *2021.09 - 2024.06*, Master, Sun Yat-sen University, School of Computer Science and Engineering
 - *2017.09 - 2021.06*, Undergraduate, School of Electronics and Communication Engineering
 
