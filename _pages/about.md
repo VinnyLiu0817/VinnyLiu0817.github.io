@@ -27,7 +27,7 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 # 🔥 News
 <div class="news-box" markdown="1">
 
-* **[Dec 2026]** 🎉 Our work about a novel generalizability evaluation method for vertical federated learning is accepted to **INFOCOM 2027**! See you in Hawaii 🏝️!
+* **[Dec 2026]** 🎉 Our work about a novel generalizability evaluation method for vertical federated learning is accepted to **INFOCOM 2027**! See you in Hawaii 🏝️! [(Link)](http://arxiv.org/abs/2612.21835)
 
 * **[Aug 2026]** 🎉 Our work about multi-agent LLM application for paper-code discrepancy detection is accepted to **EMNLP 2026 (Main)**! See you in Budapest🇭🇺! [(Link)](https://arxiv.org/abs/2609.03416)
 
@@ -54,7 +54,9 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 
 ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federated Learning
 
-**Weijie Liu**, Xinchen Zhang, Zhihan Jiang, Jinze Li, Xiaoxi Zhang, Edith Cheuk-Han Ngai
+**Weijie Liu**, Xinchen Zhang, Zhihan Jiang, Jinze Li, Xiaoxi Zhang, Edith C.H. Ngai
+
+[**[Paper]**](http://arxiv.org/abs/2612.21835)
 
 <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A novel approach to evaluating model generalizability in vertical federated learning without the need for held-out validation data.
@@ -66,7 +68,7 @@ ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federa
 
 [Dude: A Dual-Detection Multi-Agent System for Paper-Code Discrepancy Detection](https://arxiv.org/abs/2609.03416)
 
-**Weijie Liu**, Running Zhao, Wenhao Yuan, Jinfeng Xu, Zhanfeng Xu, Xiaoxi Zhang, Edith Cheuk-Han Ngai
+**Weijie Liu**, Running Zhao, Wenhao Yuan, Jinfeng Xu, Zhanfeng Xu, Xiaoxi Zhang, Edith C.H. Ngai
 
 [**[Paper]**](https://arxiv.org/abs/2504.17528) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> [**[Code]**](https://github.com/VinnyLiu0817/Dude) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A multi-agent system designed to automatically detect discrepancies between academic papers and their corresponding code implementations.
@@ -78,7 +80,7 @@ ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federa
 
 [TACO: Tackling Over-correction in Federated Learning with Tailored Adaptive Correction](https://arxiv.org/abs/2504.17528)
 
-**Weijie Liu**, Ziwei Zhan, Carlee Joe-Wong, Edith Ngai, Jingpu Duan, Deke Guo, Xu Chen, Xiaoxi Zhang
+**Weijie Liu**, Ziwei Zhan, Carlee Joe-Wong, Edith C.H. Ngai, Jingpu Duan, Deke Guo, Xu Chen, Xiaoxi Zhang
 
 [**[Paper]**](https://arxiv.org/abs/2504.17528) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - The first investigation into the hidden over-correction phenomenon brought by the uniform model correction coefficients across clients adopted by existing FL methods
@@ -88,11 +90,11 @@ ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federa
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMC 2024</div><img src='images/dynamite.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[DYNAMITE: Dynamic Interplay of Mini-batch Size and Aggregation Frequency for Federated Learning with Static and Streaming Datasets](https://arxiv.org/pdf/2310.14906)
+[DYNAMITE: Dynamic Interplay of Mini-batch Size and Aggregation Frequency for Federated Learning with Static and Streaming Datasets](https://arxiv.org/abs/2310.14906)
 
 **Weijie Liu**, Xiaoxi Zhang, Jingpu Duan, Carlee Joe-Wong, Zhi Zhou, Xu Chen
 
-[**[Paper]**](https://arxiv.org/pdf/2310.14906) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**[Paper]**](https://arxiv.org/abs/2310.14906) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 -  A new convergence bound for training error considering heterogeneous datasets across devices and derive closed-form solutions for co-optimized batch size and aggregation frequency 
 </div>
 </div>
