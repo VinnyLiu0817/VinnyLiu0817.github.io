@@ -19,7 +19,7 @@ redirect_from:
 
 Hi👋! This is Weijie, you may also call me Vinny. 
 
-I am currently a third-year PhD student at **The University of Hong Kong**, under the supervision of [Prof. Edith C.H. Ngai](https://ece.hku.hk/people/echngai/). I received the Bachelor and Master degree in Computer Technology, **Sun Yat-sen University** under the supervision of [Prof. Xiaoxi Zhang](https://0xxz.github.io), and [Prof. Xu Chen](https://sites.google.com/view/xcsysu/home). My research strives to shed light on the blackbox of deep learning with theoretical analysis and delicate algorithm design, addressing practical problems in deep learning and LLM applications.
+I am currently a third-year PhD student at **The University of Hong Kong**, under the supervision of [Prof. Edith C.H. Ngai](https://ece.hku.hk/people/echngai/). I received the Bachelor and Master degree in Computer Technology, **Sun Yat-sen University** under the supervision of [Prof. Xiaoxi Zhang](https://0xxz.github.io), and [Prof. Xu Chen](https://sites.google.com/view/xcsysu/home). My research strives to shed light on the blackbox of deep learning with theoretical analysis and delicate algorithm design, addressing practical problems in deep learning and LLM applications. Here is my [cv]({{ '/docs/Weijie_CV_en.pdf' | relative_url }}).
 
 Currently, my research focuses on **Agentic LLM** and **Agent security**, and I look forward to collaborating with researchers in these fields. Feel free to contact me via Email.
 
@@ -47,9 +47,8 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 
 </div>
 
-# 📝 Selected Publications
+# 📝 Selected Publications [(Full List)](https://scholar.google.com/citations?user=jBqijFIAAAAJ&hl)
 
-- [Full publication list](https://scholar.google.com/citations?user=jBqijFIAAAAJ&hl)
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">INFOCOM 2027</div><img src='images/ADE-image2.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -113,8 +112,8 @@ ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federa
 
 # 🎖 Honors and Awards
 - *2026.08* ICML 2026 Gold Reviewer award 
-- *2024.12* International Conference on Mobility, Sensing and Networking Best Student Paper Award 
-- *2023.06* IEEE/ACM International Symposium on Quality of Service Best Paper Candidate
+- *2024.12* International Conference on Mobility, Sensing and Networking (MSN 2024) Best Student Paper Award 
+- *2023.06* IEEE/ACM International Symposium on Quality of Service (IWQoS 2023) Best Paper Candidate
 - *2021-2024* Excellent Postgraduate First Prize Scholarship * 3
 - *2018-2020* Excellent Undergraduate Second Prize Scholarship * 2
 
@@ -126,7 +125,7 @@ I served as a reviewer / PC member for the following conferences and journals:
 # 📖 Educations
 - *2024.09 - Present*, Ph.D, The University of Hong Kong, Department of Electrical and Computer Engineering
 - *2021.09 - 2024.06*, Master, Sun Yat-sen University, School of Computer Science and Engineering
-- *2017.09 - 2021.06*, Undergraduate, School of Electronics and Communication Engineering
+- *2017.09 - 2021.06*, Undergraduate, Sun Yat-sen University, School of Electronics and Communication Engineering
 
 <!-- # 💻 Internships
 - I am currently open to internship oppotunity -->

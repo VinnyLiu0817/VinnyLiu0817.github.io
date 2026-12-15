@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Weijie (Vinny) Liu"
   avatar           : "images/selfie.png"
-  bio              : "Ph.D. Student in HKU"
+  bio              : "Ph.D. Candidate in HKU"
   location         : "Hong Kong"
   employer         :
   pubmed           : 
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : "https://x.com/Vinny5054610465"
   vine             :
   weibo            :
   xing             :
@@ -65,7 +65,8 @@ include:
   - _pages
   - files
 exclude:
-  - docs
+  - docs/README-zh.md
+  - docs/screenshot.png
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"
