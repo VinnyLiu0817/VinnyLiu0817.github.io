@@ -27,21 +27,23 @@ Currently, my research focuses on **Agentic LLM** and **Agent security**, and I 
 # 🔥 News
 <div class="news-box" markdown="1">
 
+* **[Dec 2026]** 🎉 One collaborative paper about benchmarking the starting-state robustness of coding agents is accepted to **ICLR 2027**! Congrats Jinze! [(SWE-Residual)](https://arxiv.org/abs/2610.25899)
+
 * **[Dec 2026]** 🎉 Our work about a novel generalizability evaluation method for vertical federated learning is accepted to **INFOCOM 2027**! See you in Hawaii 🏝️! [(Link)](http://arxiv.org/abs/2612.21835)
 
 * **[Aug 2026]** 🎉 Our work about multi-agent LLM application for paper-code discrepancy detection is accepted to **EMNLP 2026 (Main)**! See you in Budapest🇭🇺! [(Link)](https://arxiv.org/abs/2609.03416)
 
-* **[Aug 2026]** 🎉 One paper about personalization inertia in LLM agents is accepted to **EMNLP 2026 (Findings)**! Congrats Wenhao!
+* **[Aug 2026]** 🎉 One collaborative paper about personalization inertia in LLM agents is accepted to **EMNLP 2026 (Findings)**! Congrats Wenhao!
 
-* **[Aug 2026]** 🎉 One paper about multimodal recommendation is accepted to **KDD 2026**! Congrats Jinfeng!
+* **[Aug 2026]** 🎉 One collaborative paper about multimodal recommendation is accepted to **KDD 2026**! Congrats Jinfeng!
 
-* **[May 2025]** 🎉 One paper about accelerating gradient computation in personalized federated learning is accepted to **Computer Network**! Congrats Ziwei!
+* **[May 2025]** 🎉 One collaborative paper about accelerating gradient computation in personalized federated learning is accepted to **Computer Network**! Congrats Ziwei!
 
-* **[May 2025]** 🎉 One paper about pipeline acceleration in vertical federated learning is accepted to **IWQoS 2025**! Congrats Tian!
+* **[May 2025]** 🎉 One collaborative paper about pipeline acceleration in vertical federated learning is accepted to **IWQoS 2025**! Congrats Tian!
 
 * **[Mar 2025]** 🎉 Our work about investigating and tackling over-correction phenomenon in federated learning is accepted to **ICDCS 2025**! See you in Scotland! 🇬🇧 [(Link)](https://arxiv.org/abs/2504.17528)
 
-* **[Dec 2024]** 🏆 One paper about fine-grained aggregation in Mixture-of-Expert has won the **Best Student Paper Award** in **MSN 2024** [(Link)](https://arxiv.org/pdf/2411.02115)! Congrats Ziwei!
+* **[Dec 2024]** 🏆 One collaborative paper about fine-grained aggregation in Mixture-of-Expert has won the **Best Student Paper Award** in **MSN 2024** [(Link)](https://arxiv.org/pdf/2411.02115)! Congrats Ziwei!
 
 * **[Sep 2024]** 🚩 Start my Ph.D. at The University of Hong Kong.
 
