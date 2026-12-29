@@ -72,7 +72,7 @@ ADE: A Validation-Free Method for Evaluating Generalizability in Vertical Federa
 
 **Weijie Liu**, Running Zhao, Wenhao Yuan, Jinfeng Xu, Zhanfeng Xu, Xiaoxi Zhang, Edith C.H. Ngai
 
-[**[Paper]**](https://arxiv.org/abs/2504.17528) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> [**[Code]**](https://github.com/VinnyLiu0817/Dude) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**[Paper]**](https://aclanthology.org/2026.emnlp-main.1017/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> [**[Code]**](https://github.com/VinnyLiu0817/Dude) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A multi-agent system designed to automatically detect discrepancies between academic papers and their corresponding code implementations.
 </div>
 </div>
